@@ -1,0 +1,44 @@
+.marqueewrap{
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  background-color: black;
+  color: white;
+}
+
+.marqueecontent {
+  display: inline-flex;
+  animation: marquee-scroll 20s linear infinite;
+}
+
+.marqueeitem {
+  display: inline-flex;
+  align-items: center;
+  gap: 40px;
+  padding-right: 100px; /* spacing between loops */
+}
+
+.marqueetext {
+  font-size: 300px;
+  font-weight: bold;
+  color: white;
+  line-height: 1;
+  text-transform: uppercase;
+  margin-top: 80px;
+  margin-bottom: 60px;
+}
+
+.marqueeimg {
+  height: 250px;
+  object-fit: contain;
+}
+
+/* Keyframes for continuous loop */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

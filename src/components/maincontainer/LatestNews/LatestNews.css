@@ -1,0 +1,87 @@
+.firstcontainer {
+  position: relative;
+  width: 100%;
+  background-color: black;
+}
+.media h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 100px;
+    color: white;
+}
+
+.videocontainer {
+  position: relative;
+}
+
+.video {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: none;
+}
+
+.heading {
+  position: absolute;
+  top: 10%;
+  left: 10%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 600px;
+  margin-left: 400px;
+}
+
+.heading h1 {
+  font-size: 32px;
+  font-weight: 400;
+  color: white;
+  
+  font-family:  Bugatti Display, ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", Segoe UI Symbol, "Noto Color Emoji";;
+  margin: 0 0 8px 0; /* small gap below heading */
+}
+
+.heading p {
+  font-size: 16px;
+  margin: 0 0 12px 0;
+  line-height: 1.5;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  white-space: normal; /* ensures text wraps properly */
+}
+.break-line {
+  display: block;
+  margin-top: 4px;
+  margin-left: 150px;
+ 
+}
+
+
+
+
+.bn {
+  height: 50px;
+  width: 200px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-left: 10px;
+  margin-top: 20px;
+  margin-right: 50px;
+  /* margin-right: 750px; */
+}
+
+.bn:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+  transform: scale(1.05);
+}

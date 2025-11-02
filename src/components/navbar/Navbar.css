@@ -1,0 +1,65 @@
+/* Container for the whole navbar */
+.navbar {
+  height: 70px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(27, 28, 26);
+  padding: 0 30px; /* Add padding around the edges */
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* Left Section */
+.list1 {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* space between items */
+    margin-bottom: 10px;
+
+}
+
+/* Center Section (BUGATTI Logo) */
+.list2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+/* BUGATTI text styling */
+.list2 h1 {
+  margin: 0;
+  padding: 0;
+  font-size: 34px;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: antiquewhite;
+}
+
+/* Right Section */
+.list3 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 10px;
+
+}
+
+/* Optional: style individual list items */
+.list1 p,
+.list3 p {
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+/* .list1 p:hover,
+.list3 p:hover {
+  color: darkgreen;
+} */

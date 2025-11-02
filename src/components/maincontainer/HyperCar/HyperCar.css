@@ -1,0 +1,115 @@
+.maincontent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px; /* fixed '30x' to '30px' */
+  font-weight: 500;
+  background-color: black;
+  color: blanchedalmond;
+}
+ 
+
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+  background-color: black;
+  
+}
+
+.item {
+  position: relative;
+  width: 45%;
+  max-width: 500px;
+  height: 700px;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  flex-shrink: 0;
+  transition: transform 0.4s ease;
+}
+
+@media (max-width: 768px) {
+  .item {
+    width: 100%;
+  }
+}
+
+.zoom-container {
+  overflow: hidden;
+  height: 100%;
+}
+
+.mediaimg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.item:hover .mediaimg {
+  transform: scale(1.1); /* Zoom effect */
+}
+
+.mediaI {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: white;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(2px);
+}
+
+.mediaI h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.mediaI p {
+  margin: 0;
+  font-size: 120px;
+  font-family: 'Edwardian Script ITC', cursive;
+  font-weight: 300;
+  color: white;
+  line-height: 1;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+  text-align: center;
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mediaI button {
+  margin-left: 10px;
+  height: 50px;
+  width: 430px;
+  align-self: flex-start;
+  padding: 10px 15px;
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.mediaI button:hover {
+  /* background-color: white; */
+  color: black;
+  transform: scale(1.05);
+}

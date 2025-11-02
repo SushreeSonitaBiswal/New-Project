@@ -1,0 +1,129 @@
+/* html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* This hides all scrollbars */
+ /* height: 100%;
+  width: 100%;
+} */
+
+.maioncontainer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 30x;
+  font-weight: 300;
+  /* font-weight: 500; */
+  background-color: #000;
+  
+}
+/* .maioncontainer {
+  width: 100vw;
+  height: 100vh;
+  padding: 40px;
+  box-sizing: border-box;
+  overflow: hidden; /* Hides internal overflow */
+ /* background-color: #f5f5f5;
+  text-align: center;
+} */
+
+.maioncontainer h1 {
+  margin-top: 200px;
+  margin-bottom: 20px;
+}
+
+.maioncontainer p {
+  
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.content-container {
+  display: flex;
+  flex-wrap: nowrap; /* Prevent wrapping */
+  gap: 20px;
+  justify-content: center;
+  overflow-x: hidden; /* Optional: for horizontal scroll on smaller screens*/
+  background-color: black;
+ 
+}
+
+.media-item {
+  position: relative;
+  width: 500px;   /* 👈 Set a fixed width */
+  height: 700px;  /* 👈 Set a fixed height */
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  flex-shrink: 0; /* Prevent shrinking */
+   margin-top: 500px;
+}
+
+
+.media-image {
+   width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.media-info {
+    /* display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center; */
+  position: absolute;
+  top: 0;
+  left:0;
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-between; */
+  color: white;
+  background: rgba(0, 0, 0, 0.4); /* semi-transparent overlay */
+}
+
+.media-info h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+   
+}
+
+.media-info p {
+  margin: 0;
+  font-size: 14px;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+}
+/* For Buttons */
+.media-info button {
+  align-self: flex-start;
+  padding: 10px 15px;
+  background-color: #ffffffcc;
+  color: #000;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.media-info button:hover {
+  background-color: #fff;
+}
+/* Zoom on hover */
+.media-item:hover .media-image {
+  transform: scale(1.1); /* zoom in 10% */
+}
+
+
+
+
+
+

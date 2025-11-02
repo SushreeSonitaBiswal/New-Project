@@ -1,0 +1,106 @@
+ 
+ .cont{
+  background-color: black;
+ }
+ .actualcontainer h1
+ {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: xx-large;
+  color: white;
+ }
+.actualcontainer p {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  font-size: xx-large;
+  Margin: 0.1em 0; /* Adjust the vertical spacing here */
+    margin-top: 1em;
+    color: white;
+ 
+}
+
+.leftandrightcontainer {
+  min-height: 100vh; /* Full screen height */
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Centers children horizontally */
+  /* background: linear-gradient(135deg, blueviolet, mediumpurple); gradient for style */
+  padding: 40px;
+  background-color: black;
+  /* gap: 20px; */
+}
+
+.left  {
+  flex: 1;
+  height: 840px;
+  /* border-radius: 12px; */
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+   /* background-color: chartreuse; */
+   /* background-color: black; */
+}
+
+ 
+.right{
+  flex: 1;
+  height: 840px;
+  /* border-radius: 12px; */
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+   background-color: blackbl;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  background-color: black;
+ }
+ 
+
+.left:hover {
+  transform: scale(1.03); /* subtle zoom on hover */
+}
+.right h1{
+   font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 20px 90px;
+  
+}
+.right h1 span {
+  color:white; /* Highlight span (you can use blue or Bugatti-themed color) */
+  font-weight: 800;
+}
+.right p{
+  font-size: x-large;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  margin-left: 50px;
+  margin-bottom: 30px;
+  /* color: white; */
+}
+.bt {
+  margin-left: 70px;
+  margin-right: 30px;
+  height: 50px;
+  width: 520px;
+  align-self: flex-start;
+  padding: 10px 15px;
+
+  background-color: black;   /* change from transparent to black */
+  color: white;              /* white text */
+  border: 2px solid white;   /* white border */
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
